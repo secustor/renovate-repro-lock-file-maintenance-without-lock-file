@@ -1,0 +1,16 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": ["at any time"]
+  },
+  "minimumReleaseAge": "3 days",
+  "minimumReleaseAgePackageManagerSync": true,
+  "packageRules": [
+    {
+      "description": "Only lock file maintenance, to keep the reproduction small",
+      "matchUpdateTypes": ["major", "minor", "patch", "pin", "digest"],
+      "enabled": false
+    }
+  ]
+}

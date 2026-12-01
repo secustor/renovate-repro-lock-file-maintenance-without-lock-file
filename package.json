@@ -1,0 +1,7 @@
+{
+  "name": "renovate-repro",
+  "private": true,
+  "dependencies": {
+    "ms": "^2.0.0"
+  }
+}
