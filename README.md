@@ -1,6 +1,6 @@
 # Reproduction: lock file maintenance waits for a package file without a lock file
 
-Reproduction for [renovatebot/renovate#48539](https://github.com/renovatebot/renovate/pull/48539).
+Reproduction for [renovatebot/renovate#48543](https://github.com/renovatebot/renovate/pull/48543).
 
 ## Current behavior
 
